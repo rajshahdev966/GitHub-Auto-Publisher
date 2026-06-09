@@ -1,6 +1,6 @@
 # GitHub Auto Publisher — Auto-Sync & Backup to GitHub
 
-🔐 [Privacy Policy](https://github.com/rajshahdev966/JS-Learn-Everything/blob/main/PRIVACY.md) | 📦 [Download Latest VSIX (v2.0.2)](https://github.com/rajshahdev966/JS-Learn-Everything/raw/main/github-auto-publisher-2.0.2.vsix)
+🔐 [Privacy Policy](./PRIVACY.md) | 📦 [Download Latest VSIX (v2.0.2)](https://github.com/rajshahdev966/JS-Learn-Everything/raw/main/github-auto-publisher-2.0.2.vsix)
 
 **GitHub Auto Publisher** is an SEO-optimized, production-ready Visual Studio Code extension designed for developers, bloggers, writers, and students who want to automatically or manually back up and sync their files to GitHub. 
 
@@ -22,7 +22,7 @@ Say goodbye to manual `git add`, `git commit`, and `git push` command-line cycle
 
 Below is a preview of the clean, theme-adaptive dashboard available in your VS Code Activity Bar:
 
-![GitHub Auto Publisher Dashboard](media/dashboard_screenshot.png)
+![GitHub Auto Publisher Dashboard](./dashboard.png)
 
 ---
 
