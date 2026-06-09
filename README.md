@@ -1,8 +1,6 @@
 # GitHub Auto Publisher — Auto-Sync & Backup to GitHub
 
-[![Version](https://img.shields.io/visual-studio-marketplace/v/rajshah.github-auto-publisher?style=for-the-badge&logo=visual-studio-code)](https://marketplace.visualstudio.com/)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/rajshah.github-auto-publisher?style=for-the-badge)](https://marketplace.visualstudio.com/)
-[![License](https://img.shields.io/github/license/rajshahdev966/JS-Learn-Everything?style=for-the-badge)](https://github.com/)
+🔐 [Privacy Policy](https://github.com/rajshahdev966/JS-Learn-Everything/blob/main/PRIVACY.md) | 📦 [Download Latest VSIX (v2.0.2)](https://github.com/rajshahdev966/JS-Learn-Everything/raw/main/github-auto-publisher-2.0.2.vsix)
 
 **GitHub Auto Publisher** is an SEO-optimized, production-ready Visual Studio Code extension designed for developers, bloggers, writers, and students who want to automatically or manually back up and sync their files to GitHub. 
 
@@ -73,3 +71,10 @@ Customize how the extension publishes files in your user settings panel (`Ctrl+,
 
 #### Q: How do I change the repository linked to the folder?
 **A:** You can change it at any time by clicking **Connect Repository** or **Create Repository** in the dashboard, which re-maps your local Git `origin` remote.
+
+---
+
+## 🚀 Continuous Improvement & Feedback
+
+We are committed to constantly improving **GitHub Auto Publisher** based on your needs. If you have feature requests, suggestions, or discover any issues, please let us know. Your feedback helps shape the future of this tool!
+
