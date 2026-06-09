@@ -171,6 +171,18 @@ export class GitService {
       }
     }
 
+    // Reconcile branch histories by pulling from the remote branch first.
+    // We allow unrelated histories to merge (e.g. if the remote repo has files like README/License
+    // and the local repo is newly initialized), using the standard merge strategy (--no-rebase).
+    try {
+      await git.pull('origin', branch, {
+        '--allow-unrelated-histories': null,
+        '--no-rebase': null
+      });
+    } catch (pullError) {
+      // Ignore failures if the branch does not exist on the remote yet (typical for a brand new repo)
+    }
+
     // Push to origin
     // Use --set-upstream to configure remote tracking branch if pushing for the first time
     await git.push('origin', branch, { '--set-upstream': null });
