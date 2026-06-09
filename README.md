@@ -1,6 +1,6 @@
 # GitHub Auto Publisher — Auto-Sync & Backup to GitHub
 
-🔐 [Privacy Policy](./PRIVACY.md) | 📦 [Download Latest VSIX (v2.0.2)](https://github.com/rajshahdev966/JS-Learn-Everything/raw/main/github-auto-publisher-2.0.2.vsix)
+🔐 [Privacy Policy](./PRIVACY.md) | 📦 [Download Latest VSIX (v2.0.2)](https://drive.google.com/uc?id=1GMt0bHxALGYfwCouoza1JiJ3ibpO7nju)
 
 **GitHub Auto Publisher** is an SEO-optimized, production-ready Visual Studio Code extension designed for developers, bloggers, writers, and students who want to automatically or manually back up and sync their files to GitHub. 
 
